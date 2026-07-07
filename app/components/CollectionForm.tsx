@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { Calendar, MapPin, Send, User, Mail, Phone, Package, FileText, ChevronDown, CheckCircle2, Clock, Truck } from 'lucide-react';
 import { toast } from 'sonner';
-import { ImageWithFallback } from '@/app/components/figma/ImageWithFallback';
+import { ImageWithFallback } from '@/app/figma/ImageWithFallback';
 
 const wasteTypes = [
   { value: 'recyclables',   label: 'Déchets recyclables', icon: '♻️' },
@@ -200,7 +200,7 @@ export function CollectionForm() {
             {/* Image */}
             <div className="rounded-2xl overflow-hidden shadow-lg aspect-video">
               <ImageWithFallback
-                src="https://images.unsplash.com/photo-1729162090613-b74571e233ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyZWN5Y2xpbmclMjB3YXN0ZSUyMGNvbGxlY3Rpb258ZW58MXx8fHwxNzY4ODgwMjc5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                src="/assets/Image 1.jpg"
                 alt="Collecte de déchets"
                 className="w-full h-full object-cover"
               />

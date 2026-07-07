@@ -1,7 +1,7 @@
 "use client";
 
 import { Leaf, Truck, ShoppingBag, Wallet, ArrowRight, Play } from 'lucide-react';
-import { ImageWithFallback } from './figma/ImageWithFallback';
+import { ImageWithFallback } from '../figma/ImageWithFallback';
 
 function scrollTo(id: string) {
   document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
@@ -132,7 +132,7 @@ export function Hero() {
           <div className="relative">
             <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl">
               <ImageWithFallback
-                src="https://images.unsplash.com/photo-1767707724334-785259e6c9a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbnZpcm9ubWVudCUyMGdyZWVuJTIwbmF0dXJlfGVufDF8fHx8MTc2ODg4MDI4MHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
+                src="/assets/Image 3.jpg"
                 alt="Environnement vert"
                 className="w-full h-full object-cover"
               />

@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { Menu, X, Mail, Lock, Eye, EyeOff, Leaf } from 'lucide-react';
-import { Button } from './ui/button';
+import { Button } from '../ui/button';
 import { Logo } from './Logo';
 
 interface LoginModalProps {
